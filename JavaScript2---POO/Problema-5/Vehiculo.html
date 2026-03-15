@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Control de Vehículos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+    
+        <h2>Control de Vehículos</h2>
+    
+        <input type="text" id="placa" placeholder="Placa del vehículo">
+        <input type="number" id="velocidad" placeholder="Cantidad velocidad">
+    
+        <br><br>
+    
+        <button class="btn-registrar" onclick="registrarVehiculo()">Registrar vehículo</button>
+        <button class="btn-acelerar" onclick="acelerarVehiculo()">Acelerar</button>
+        <button class="btn-frenar" onclick="frenarVehiculo()">Frenar</button>
+    
+        <h3 id="resultado"></h3>
+    
+    </div>
+
+    <script src="js/acelerarVehiculo.js"></script>
+    <script src="js/Control.js"></script>
+    <script src="js/frenarVehiculo.js"></script>
+    <script src="js/Vehiculo.js"></script>
+
+</body>
+
+</html>

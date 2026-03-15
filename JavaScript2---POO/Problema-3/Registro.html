@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+    <div class="card">
+
+        <h2>Registro de Estudiantes</h2>
+
+        <div class="form-group">
+            <input type="text" id="nombre" placeholder="Nombre del estudiante">
+            <input type="text" id="programa" placeholder="Programa">
+            <input type="number" id="nota" placeholder="Nota (0 - 5)">
+        </div>
+
+        <div class="botones">
+            <button onclick="registrarEstudiante()">Registrar</button>
+            <button onclick="consultarEstudiante()">Consultar</button>
+        </div>
+
+        <h3 id="resultado"></h3>
+
+    </div>
+</div>
+
+    <script src="js/buscarEstudiante.js"></script>
+    <script src="js/Estudiante.js"></script>
+    <script src="js/registrarEstudiante.js"></script>
+</body>
+</html>

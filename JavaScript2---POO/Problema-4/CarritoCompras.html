@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+    
+        <h2>Carrito de Compras</h2>
+    
+        <input type="text" id="nombre" placeholder="Nombre del producto">
+        <input type="number" id="precio" placeholder="Precio">
+    
+        <br><br>
+    
+        <button onclick="agregarProducto()">Agregar producto</button>
+    
+        <h3>Productos en el carrito</h3>
+    
+        <ul id="listaProductos"></ul>
+    
+        <h3 id="total">Total: $0</h3>
+    
+        <h3 id="resultado"></h3>
+    
+    </div>
+    <script src="js/Producto.js"></script>
+    <script src="js/AgregarProducto.js"></script>
+    <script src="js/EliminarProducto.js"></script>
+    <script src="js/total.js"></script>
+    <script src="js/mostrarLista.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Sistema de Cuenta Bancaria</h2>
+    
+    <input type="text" id="titular" placeholder="Titular">
+    <input type="text" id="numero" placeholder="Número de cuenta">
+    <input type="number" id="saldo" placeholder="Saldo inicial">
+    
+    <button onclick="crearCuenta()">Crear cuenta</button>
+    <br> <br>
+    <input type="number" id="cantidad" placeholder="Cantidad">
+    
+    <button onclick="depositar()">Depositar</button>
+    <button onclick="retirar()">Retirar</button>
+    <button onclick="verSaldo()">Consultar saldo</button>
+    <h3 id="resultado"></h3>
+
+
+    <script src="js/Cliente.js"></script>
+    <script src="js/CuentaBancaria.js"></script>
+    <script src="js/Depositar.js"></script>
+    <script src="js/Retirar.js"></script>
+    <script src="js/ConsultarSaldo.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Sistema de Biblioteca</h2>
+
+        <input type="text" id="titulo" placeholder="Título del libro">
+        <input type="text" id="autor" placeholder="Autor">
+
+        <br><br>
+
+        <button onclick="registrarLibro()">Registrar libro</button>
+        <button onclick="prestarLibro()">Prestar libro</button>
+        <button onclick="devolverLibro()">Devolver libro</button>
+        <button onclick="consultarLibro()">Consultar libro</button>
+
+        <h3 id="resultado"></h3>
+
+    </div>
+
+    <script src="js/Libro.js"></script>
+    <script src="js/registrarLibro.js"></script>
+
+</body>
+
+</html>
